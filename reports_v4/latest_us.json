@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-08-26T11:19:55.003765",
+  "generated_at": "2026-12-01T11:38:20.887118",
   "market": "US",
   "stats": {
-    "total": 50,
+    "total": 2,
     "fresh": 1,
-    "short": 3,
-    "long": 8
+    "short": 0,
+    "long": 1
   },
   "analysis": {
-    "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CeRGcKzibZt7SqnBW96Vy'}"
+    "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChawUfXizHKTJh75bQMbd'}"
   }
 }
