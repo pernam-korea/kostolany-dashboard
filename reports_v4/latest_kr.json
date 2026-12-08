@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:01:42.665259",
+  "generated_at": "2026-12-08T22:09:02.375104",
   "market": "KR",
   "stats": {
     "total": 2,
@@ -8,6 +8,6 @@
     "long": 1
   },
   "analysis": {
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfYdYUfXYojuzAFwV11u, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chq2EXsqtymZXee9AAkHJ, path: /v1/messages, type: invalid_request_error)"
   }
 }
