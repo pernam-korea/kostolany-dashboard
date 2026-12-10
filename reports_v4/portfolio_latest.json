@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:34:08.609232",
+  "generated_at": "2026-12-10T01:11:32.257535",
   "positions": [
     {
       "holding": {
@@ -16,10 +16,10 @@
         "notes": "현재가 19.43 / 손익률 +8.02%"
       },
       "calc": {
-        "current_price": 19.81,
-        "pnl_pct": 10.41,
-        "pnl_amt": 50.42,
-        "hold_days": 707,
+        "current_price": 19.96,
+        "pnl_pct": 11.24,
+        "pnl_amt": 54.47,
+        "hold_days": 708,
         "target_reached": null,
         "at_stop": false,
         "at_target": false
@@ -40,10 +40,10 @@
         "notes": "현재가 131.24 / 손익률 +51.20%"
       },
       "calc": {
-        "current_price": 88.7418,
-        "pnl_pct": 2.15,
-        "pnl_amt": 9.35,
-        "hold_days": 707,
+        "current_price": 82.9203,
+        "pnl_pct": -4.55,
+        "pnl_amt": -19.76,
+        "hold_days": 708,
         "target_reached": null,
         "at_stop": false,
         "at_target": false
@@ -64,10 +64,10 @@
         "notes": "현재가 419.28 / 손익률 +6.88%"
       },
       "calc": {
-        "current_price": 375.5721,
-        "pnl_pct": -4.21,
-        "pnl_amt": -16.49,
-        "hold_days": 707,
+        "current_price": 401.332,
+        "pnl_pct": 2.36,
+        "pnl_amt": 9.27,
+        "hold_days": 708,
         "target_reached": null,
         "at_stop": false,
         "at_target": false
@@ -88,10 +88,10 @@
         "notes": "현재가 3.91 / 손익률 -69.75% ⚠️ 대규모 손실"
       },
       "calc": {
-        "current_price": 12.3309,
-        "pnl_pct": -4.53,
-        "pnl_amt": -57.93,
-        "hold_days": 707,
+        "current_price": 13.2475,
+        "pnl_pct": 2.57,
+        "pnl_amt": 32.82,
+        "hold_days": 708,
         "target_reached": null,
         "at_stop": false,
         "at_target": false
@@ -112,10 +112,10 @@
         "notes": "현재가 102.90 / 손익률 -22.31%"
       },
       "calc": {
-        "current_price": 129.3118,
-        "pnl_pct": -2.09,
-        "pnl_amt": -38.59,
-        "hold_days": 707,
+        "current_price": 127.733,
+        "pnl_pct": -3.28,
+        "pnl_amt": -60.69,
+        "hold_days": 708,
         "target_reached": null,
         "at_stop": false,
         "at_target": false
@@ -136,10 +136,10 @@
         "notes": "현재가 43.40 / 손익률 +17.43%"
       },
       "calc": {
-        "current_price": 37.3841,
-        "pnl_pct": 1.01,
-        "pnl_amt": 6.74,
-        "hold_days": 707,
+        "current_price": 36.0739,
+        "pnl_pct": -2.53,
+        "pnl_amt": -16.84,
+        "hold_days": 708,
         "target_reached": null,
         "at_stop": false,
         "at_target": false
@@ -160,10 +160,10 @@
         "notes": "현재가 99.95 / 손익률 +0.85%"
       },
       "calc": {
-        "current_price": 96.7308,
-        "pnl_pct": -2.12,
-        "pnl_amt": -6.28,
-        "hold_days": 707,
+        "current_price": 98.0498,
+        "pnl_pct": -0.78,
+        "pnl_amt": -2.32,
+        "hold_days": 708,
         "target_reached": null,
         "at_stop": false,
         "at_target": false
@@ -184,10 +184,10 @@
         "notes": "현재가 396.88 / 손익률 -0.72%"
       },
       "calc": {
-        "current_price": 417.3646,
-        "pnl_pct": 4.52,
-        "pnl_amt": 7.22,
-        "hold_days": 707,
+        "current_price": 407.7557,
+        "pnl_pct": 2.11,
+        "pnl_amt": 3.37,
+        "hold_days": 708,
         "target_reached": null,
         "at_stop": false,
         "at_target": false
@@ -208,10 +208,10 @@
         "notes": "현재가 281,500 / 손익률 +22.31%"
       },
       "calc": {
-        "current_price": 228056.217,
-        "pnl_pct": -0.5,
-        "pnl_amt": -4623.13,
-        "hold_days": 707,
+        "current_price": 220549.7063,
+        "pnl_pct": -3.78,
+        "pnl_amt": -34649.17,
+        "hold_days": 708,
         "target_reached": null,
         "at_stop": false,
         "at_target": false
@@ -232,10 +232,10 @@
         "notes": "현재가 272,500 / 손익률 +9.20%"
       },
       "calc": {
-        "current_price": 239358.4565,
-        "pnl_pct": -3.68,
-        "pnl_amt": -9141.54,
-        "hold_days": 707,
+        "current_price": 241131.8692,
+        "pnl_pct": -2.97,
+        "pnl_amt": -7368.13,
+        "hold_days": 708,
         "target_reached": null,
         "at_stop": false,
         "at_target": false
@@ -256,10 +256,10 @@
         "notes": "현재가 111,800 / 손익률 -1.05%"
       },
       "calc": {
-        "current_price": 113810.6541,
-        "pnl_pct": 1.17,
-        "pnl_amt": 1310.65,
-        "hold_days": 707,
+        "current_price": 117464.8373,
+        "pnl_pct": 4.41,
+        "pnl_amt": 4964.84,
+        "hold_days": 708,
         "target_reached": null,
         "at_stop": false,
         "at_target": false
@@ -280,10 +280,10 @@
         "notes": "현재가 17,970 / 손익률 -3.17%"
       },
       "calc": {
-        "current_price": 18922.9751,
-        "pnl_pct": 2.19,
-        "pnl_amt": 4059.75,
-        "hold_days": 707,
+        "current_price": 19386.6212,
+        "pnl_pct": 4.7,
+        "pnl_amt": 8696.21,
+        "hold_days": 708,
         "target_reached": null,
         "at_stop": false,
         "at_target": false
@@ -304,10 +304,10 @@
         "notes": "현재가 12,570 / 손익률 -4.21%"
       },
       "calc": {
-        "current_price": 13221.1177,
-        "pnl_pct": 0.98,
-        "pnl_amt": 4227.88,
-        "hold_days": 707,
+        "current_price": 12785.5322,
+        "pnl_pct": -2.35,
+        "pnl_amt": -10146.44,
+        "hold_days": 708,
         "target_reached": null,
         "at_stop": false,
         "at_target": false
@@ -328,10 +328,10 @@
         "notes": "현재가 39,630 / 손익률 -6.08%"
       },
       "calc": {
-        "current_price": 41025.8579,
-        "pnl_pct": -2.54,
-        "pnl_amt": -4284.57,
-        "hold_days": 707,
+        "current_price": 41758.4728,
+        "pnl_pct": -0.8,
+        "pnl_amt": -1354.11,
+        "hold_days": 708,
         "target_reached": null,
         "at_stop": false,
         "at_target": false
@@ -352,10 +352,10 @@
         "notes": "현재가 23,540 / 손익률 -1.96%"
       },
       "calc": {
-        "current_price": 23219.2028,
-        "pnl_pct": -3.08,
-        "pnl_amt": -5902.38,
-        "hold_days": 707,
+        "current_price": 24555.9407,
+        "pnl_pct": 2.5,
+        "pnl_amt": 4791.53,
+        "hold_days": 708,
         "target_reached": null,
         "at_stop": false,
         "at_target": false
@@ -363,6 +363,6 @@
     }
   ],
   "analysis": {
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChqmKuiQKchB4hH5S4cfY, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chs9xcXe1WEqXMMhp2b15, path: /v1/messages, type: invalid_request_error)"
   }
 }
